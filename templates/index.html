@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🍽️ Voice Order App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Baloo 2', cursive;
+      background: url('https://images.unsplash.com/photo-1555992336-03a23c4a1d5d') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      max-width: 600px;
+      margin: 10% auto;
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      width: 80%;
+      padding: 15px;
+      font-size: 1.2em;
+      border-radius: 10px;
+      border: none;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 10px;
+      margin: 10px;
+      background-color: #ff9800;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #f57c00;
+    }
+
+    #output {
+      margin-top: 20px;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🍕 Order Your Food</h1>
+    <input type="text" id="orderInput" placeholder="e.g., 2 samosas and chai" />
+    <br>
+    <button onclick="submitOrder()">📤 Submit</button>
+    <button onclick="startRecording()">🎙️ Speak</button>
+    <p id="output" style="display: none;"><span id="orderText"></span></p>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
